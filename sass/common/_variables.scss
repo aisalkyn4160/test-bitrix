@@ -1,4 +1,3 @@
-
 //variables
 :root {
   --font-family: "", serif;
@@ -6,11 +5,13 @@
   --second-color: #111111;
   --accent-color: #e22e2e;
 }
-
+$PrimaryColor: #008f5d;
+$AccentColor: #2fb880;
+$Mint: #D1FBE3;
+$Yellow: #faef62;
 $FontFamily: "Inter", sans-serif;
-$MainColor: #1C1C1C;
+$MainColor: #1c1c1c;
 $SecondColor: #909090;
-$AdditionalColor: #008F5D;
-$ButtonBg: #2FB880;
-$AccentColor: #FAEF62;
+
+
 $time: all 0.3s ease;

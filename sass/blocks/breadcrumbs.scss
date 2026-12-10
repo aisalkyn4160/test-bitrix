@@ -25,7 +25,7 @@
     a{
         transition: variables.$time;
         &:hover{
-            color: variables.$AdditionalColor;
+            color: variables.$PrimaryColor;
         }
     }
     }

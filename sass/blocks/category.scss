@@ -14,18 +14,18 @@
             display: none;
         }
         input[type="radio"]:checked + label{
-            background-color: variables.$AdditionalColor;
+            background-color: variables.$PrimaryColor;
             color: #fff;
         }
         label{
             display: block;
             border-radius: 8px;
             padding: 12px 20px;
-            border: 1px solid variables.$AdditionalColor;
+            border: 1px solid variables.$PrimaryColor;
             font-weight: 700;
             font-size: 16px;
             line-height: 21px;
-            color: variables.$AdditionalColor;
+            color: variables.$PrimaryColor;
             transition: variables.$time;
             cursor: pointer;
         }

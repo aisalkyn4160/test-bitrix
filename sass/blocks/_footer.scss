@@ -13,7 +13,7 @@
     width: 32px;
     height: 32px;
     border-radius: 8px;
-    background-color: variables.$ButtonBg;
+    background-color: variables.$AccentColor;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -138,7 +138,7 @@
         align-items: center;
         justify-content: center;
         gap: 8px;
-        background: variables.$ButtonBg;
+        background: variables.$AccentColor;
         border-radius: 12px;
         font-weight: 400;
         font-size: 14px;

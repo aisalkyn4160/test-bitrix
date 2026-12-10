@@ -58,7 +58,7 @@
             display: none;
             background: none;
             border: none;
-            color: variables.$AdditionalColor;
+            color: variables.$PrimaryColor;
             cursor: pointer;
             padding: 0;
             font-size: 16px;
@@ -77,12 +77,12 @@
         display: block;
         width: max-content;
         margin: 0 auto;
-        border: 1px solid variables.$AdditionalColor;
+        border: 1px solid variables.$PrimaryColor;
         border-radius: 8px;
         padding: 14px 20px;
         font-weight: 700;
         font-size: 16px;
         line-height: 21px;
-        color: variables.$AdditionalColor;
+        color: variables.$PrimaryColor;
     }
 }

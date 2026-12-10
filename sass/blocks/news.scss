@@ -71,7 +71,7 @@
             background: #D1FBE3;
             font-size: 14px;
             line-height: 20px;
-            color: variables.$AdditionalColor;
+            color: variables.$PrimaryColor;
         }
         &__date{
             font-size: 16px;
@@ -84,7 +84,7 @@
             width: 44px;
             height: 44px;
             border-radius: 8px;
-            background: variables.$ButtonBg;
+            background: variables.$AccentColor;
             display: flex;
             align-items: center;
             justify-content: center;
