@@ -10,6 +10,13 @@ import "./cart.js";
 Fancybox.bind("[data-fancybox]", {});
 
 new MaskInput("[data-maska]");
+// ----------------------------burger-menu------------------------------------------------------
+$(function () {
+    $('.header-burger').click(function (event) {
+        $('.header-burger, .burger-menu').toggleClass('active');
+        $('html').toggleClass('lock')
+    });
+});
 
 //------------------------------------ counter----------------------------------------------
 $(function () {
