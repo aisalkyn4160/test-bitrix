@@ -10,11 +10,23 @@ import "./cart.js";
 Fancybox.bind("[data-fancybox]", {});
 
 new MaskInput("[data-maska]");
-// ----------------------------burger-menu------------------------------------------------------
+// ----------------------------burger-menu--------------------------------------------------
 $(function () {
     $('.header-burger').click(function (event) {
         $('.header-burger, .burger-menu').toggleClass('active');
         $('html').toggleClass('lock')
+    });
+});
+// -----------------------------------mobile-search-----------------------------------------
+$(function () {
+    $('.mobile-search__btn').click(function (event) {
+        $('.mobile-search__body').toggleClass('active');
+        $('html').toggleClass('lock')
+    });
+
+    $('.mobile-search__close').click(function (event) {
+        $('.mobile-search__body').removeClass('active');
+        $('html').removeClass('lock')
     });
 });
 
