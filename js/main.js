@@ -29,7 +29,13 @@ $(function () {
         $('html').removeClass('lock')
     });
 });
-
+// -----------------------------------header-catalog---------------------------------------
+$(function () {
+  $('.header__catalog__btn').click(function () {
+    $(this).toggleClass('active')
+    $(this).siblings('.header__catalog__list').slideToggle();
+  })
+});
 //------------------------------------ counter----------------------------------------------
 $(function () {
   $(".js-open-counter").click(function () {
