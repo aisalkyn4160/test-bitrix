@@ -1174,6 +1174,83 @@
   </div>
 </div>
 
+<div class="delivery-popup" id="delivery-popup" style="display: none" >
+ <div class="delivery-popup__content">
+   <form class="delivery-popup__form">
+     <div class="delivery-popup__tabs">
+       <button class="delivery-popup__tabs__btn" type="button" data-tab="pickup">Самовывоз</button>
+       <button class="delivery-popup__tabs__btn" type="button" data-tab="delivery">Доставка до двери</button>
+     </div>
+     <p>Выберите способ получения заказа, чтобы увидеть актуальное меню</p>
+     <div class="delivery-popup__tabs__content active" data-tab="pickup">
+       <h3>Самовывоз</h3>
+       <div class="delivery-popup__addresses">
+         <label>
+           <input type="radio" name="pickup"  checked>
+           <span></span>
+           Балаклавский проспект, 48к1
+         </label>
+         <label>
+           <input type="radio" name="pickup">
+           <span></span>
+           Алтуфьевское шоссе, 14
+         </label>
+       </div>
+
+       <div>
+         <div>
+           <label>Дата</label>
+           <input type="text">
+           <span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12.9996 5.32801L7.99963 10.203L2.99962 5.32801C2.90596 5.23435 2.79662 5.18751 2.67162 5.18751C2.54662 5.18751 2.43729 5.23435 2.34363 5.32801C2.24996 5.42168 2.20312 5.53101 2.20312 5.65601C2.20312 5.78101 2.24479 5.88518 2.32812 5.96851L7.65613 11.156C7.74979 11.2497 7.86446 11.2965 8.00012 11.2965C8.13579 11.2965 8.25046 11.2497 8.34412 11.156L13.6721 5.98401C13.7555 5.89035 13.7971 5.77835 13.7971 5.64801C13.7971 5.51768 13.7503 5.40835 13.6566 5.32001C13.563 5.23168 13.4536 5.18735 13.3286 5.18701C13.2036 5.18668 13.0943 5.23351 13.0006 5.32751L12.9996 5.32801Z" fill="#008F5D"/>
+            </svg>
+          </span>
+         </div>
+         <div>
+           <label>Время</label>
+           <input type="text">
+           <span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12.9996 5.32801L7.99963 10.203L2.99962 5.32801C2.90596 5.23435 2.79662 5.18751 2.67162 5.18751C2.54662 5.18751 2.43729 5.23435 2.34363 5.32801C2.24996 5.42168 2.20312 5.53101 2.20312 5.65601C2.20312 5.78101 2.24479 5.88518 2.32812 5.96851L7.65613 11.156C7.74979 11.2497 7.86446 11.2965 8.00012 11.2965C8.13579 11.2965 8.25046 11.2497 8.34412 11.156L13.6721 5.98401C13.7555 5.89035 13.7971 5.77835 13.7971 5.64801C13.7971 5.51768 13.7503 5.40835 13.6566 5.32001C13.563 5.23168 13.4536 5.18735 13.3286 5.18701C13.2036 5.18668 13.0943 5.23351 13.0006 5.32751L12.9996 5.32801Z" fill="#008F5D"/>
+            </svg>
+          </span>
+         </div>
+       </div>
+     </div>
+     <div class="delivery-popup__tabs__content" data-tab="delivery">
+       <h3>Куда доставим?</h3>
+       <div class="delivery-popup__items">
+         <div class="delivery-popup__item">
+           <label>Адрес доставки</label>
+           <input type="text" placeholder="Адрес доставки">
+         </div>
+         <div class="delivery-popup__item">
+           <label>Кв/офис</label>
+           <input type="text" placeholder="Кв/офис">
+         </div>
+         <div class="delivery-popup__item">
+           <label>Подъезд</label>
+           <input type="text" placeholder="Подъезд">
+         </div>
+         <div class="delivery-popup__item">
+           <label>Этаж</label>
+           <input type="text" placeholder="Этаж">
+         </div>
+         <div class="delivery-popup__item">
+           <label>Домофон</label>
+           <input type="text" placeholder="Домофон">
+         </div>
+       </div>
+     </div>
+     <button class="delivery-popup__form__btn">Сохранить</button>
+   </form>
+   <div class="delivery-popup__map">
+     <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A767c722a17c5a5204a45ceeba6312fd9269c04d9d8676bda8d81c38592e0e0c0&amp;source=constructor" width="100%" height="100%" frameborder="0"></iframe>
+   </div>
+ </div>
+</div>
+
 <div class="auth-popup" id="auth-popup" display="none" style="display: none">
   <form action="">
     <div>

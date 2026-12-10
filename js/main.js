@@ -36,6 +36,17 @@ $(function () {
     $(this).siblings('.header__catalog__list').slideToggle();
   })
 });
+
+//--------------------------------- delivery-popup-tabs--------------------------------------
+$(function () {
+  $('.delivery-popup__tabs__btn:first-child').addClass('active')
+  $('.delivery-popup__tabs__btn').click(function () {
+    $('.delivery-popup__tabs__btn').removeClass('active');
+    $('.delivery-popup__tabs__content').removeClass('active');
+    $(this).addClass('active');
+    $(`.delivery-popup__tabs__content[data-tab="${this.dataset.tab}"]`).addClass('active');
+  });
+});
 //------------------------------------ counter----------------------------------------------
 $(function () {
   $(".js-open-counter").click(function () {
