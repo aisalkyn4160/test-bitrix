@@ -11,32 +11,40 @@ const BannerSwiper = new Swiper('.banner__swiper', {
 
 const PopularSwiper = new Swiper('.popular__list', {
     // loop: true,
-    slidesPerView: '6',
+    slidesPerView: 'auto',
     spaceBetween: 24,
     speed: 400,
-    // pagination: {
-    //     el: '.popular__swiper__pagination',
-    //     clickable: true,
-    // },
     navigation: {
         nextEl: '.popular .slider-next',
         prevEl: '.popular .slider-prev', 
     },
+    breakpoints: {
+        0: {
+            spaceBetween: 8,
+        },
+        768:{
+            spaceBetween: 24,
+        },
+    }
 });
 
 const NewProductsSwiper = new Swiper('.new-products__list', {
     // loop: true,
-    slidesPerView: '6',
+    slidesPerView: 'auto',
     spaceBetween: 24,
     speed: 400,
-    // pagination: {
-    //     el: '.popular__swiper__pagination',
-    //     clickable: true,
-    // },
     navigation: {
         nextEl: '.new-products .slider-next',
         prevEl: '.new-products .slider-prev', 
     },
+    breakpoints: {
+        0: {
+            spaceBetween: 8,
+        },
+        768:{
+            spaceBetween: 24,
+        },
+    }
 });
 
 const reviewsSwiper = new Swiper('.reviews__items', {

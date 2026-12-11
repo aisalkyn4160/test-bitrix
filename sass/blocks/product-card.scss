@@ -1,7 +1,8 @@
 @use "../common/variables";
 
  .product-card{
-        width: 230px;
+        width: 100%;
+        height: 100%;
         display: flex;
         flex-direction: column;
         position: relative;
@@ -50,6 +51,7 @@
             font-size: 16px;
             line-height: 24px;
             color: #909090;
+            margin-top: auto;
         }
         &__bottom{
             position: relative;
@@ -76,7 +78,7 @@
             }
             &__price{
                 font-size: 12px;
-                lheight: 16px;
+                line-height: 16px;
 
                 &::after{
                     content: " ₽";
@@ -134,3 +136,45 @@
         }
 
     }
+
+@media (max-width: 768px) {
+
+  .product-card{
+    &__img{
+      aspect-ratio: 160/164;
+    }
+    &__title{
+      min-height: 36px;
+    }
+    &__weight{
+      font-size: 12px;
+      line-height: 18px;
+    }
+    &__prices{
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0;
+    }
+    &__price{
+      font-size: 14px;
+    }
+    &__old-price{
+      font-size: 10px;
+      line-height: 14px;
+
+      &:after{
+        transform: skewX(-15deg) translateY(-6px) rotate(-15deg);
+      }
+    }
+
+    &__btn{
+      width: 36px;
+      height: 36px;
+    }
+    &__counter__value{
+      font-size: 14px;
+      line-height: 17px;
+    }
+  }
+
+}

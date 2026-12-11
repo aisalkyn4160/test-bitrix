@@ -12,6 +12,43 @@
 
     .swiper-slide{
         width: 230px;
+        height: auto;
+
+        .product-card{
+            height: 100%;
+        }
     }
 
+}
+
+@media (max-width: 1400px) {
+    .popular .swiper-slide,
+    .new-products .swiper-slide{
+        width: 249px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .popular .swiper-slide,
+    .new-products .swiper-slide{
+        width: 229px;
+    }
+}
+
+@media (max-width: 768px) {
+    .popular,
+    .new-products{
+        padding: 24px 0;
+
+        &__heading{
+            margin-bottom: 20px;
+        }
+
+        .slider-navs{
+            display: none;
+        }
+        .swiper-slide{
+            width: 160px;
+        }
+    }
 }
