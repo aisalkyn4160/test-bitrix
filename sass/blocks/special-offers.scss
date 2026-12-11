@@ -30,3 +30,15 @@
         }
     }
 }
+
+@media (max-width: 768px) {
+    .special-offers{
+        padding: 24px 0 32px;
+
+        &__items{
+            grid-template-columns: 1fr;
+            margin-top: 20px;
+            gap: 12px;
+        }
+    }
+}
