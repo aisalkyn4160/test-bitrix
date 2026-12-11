@@ -47,6 +47,9 @@
         .slider-navs{
             display: none;
         }
+        .swiper{
+            width: calc(100% + 16px);
+        }
         .swiper-slide{
             width: 160px;
         }
