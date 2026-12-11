@@ -41,3 +41,29 @@
         }
     }
 }
+
+@media (max-width: 1400px) {
+    .categories__list{
+        grid-template-columns: repeat(5, 1fr);
+    }
+    .categories__item{
+        padding: 8px;
+    }
+}
+
+@media (max-width: 768px) {
+    .categories{
+        padding: 0 0 24px 0;
+
+        &__list{
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        &__item h6{
+            font-size: 12px;
+            line-height: 16px;
+        }
+    }
+
+}
