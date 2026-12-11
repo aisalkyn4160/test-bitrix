@@ -1,29 +1,7 @@
 @use "../common/variables";
 
 .about{
-    margin: 60px 0;
-    padding: 32px;
-    border-radius: 24px;
-    background: variables.$AccentColor;
-    position: relative;
-    z-index: 1;
-
-
-    &__bg{
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        border-radius: 24px;
-        overflow: hidden;
-        z-index: -1;
-        img{
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-    }
+    padding: 60px 0;
 
     &__label{
         padding: 8px 16px;
@@ -43,11 +21,15 @@
     &__content{
         display: flex;
         gap: 32px;
+        padding: 32px;
+        border-radius: 24px;
+        background: variables.$PrimaryColor no-repeat center/cover;
+        position: relative;
+        z-index: 1;
 
         &__img{
             flex-shrink: 0;
             width: 450px;
-            height: 392px;
             overflow: hidden;
             border-radius: 20px;
             img{
@@ -77,13 +59,56 @@
     &__items{
         display: grid;
         grid-template-columns: repeat(3, 197px);
-        gap: 60px;
+        column-gap: 60px;
 
         h2{
             color: #FFF67E;
             margin-bottom: 5px;
         }
     }
+}
 
+@media (max-width: 1400px) {
+    .about__items{
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    .about__item{
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        align-items: center;
+        gap: 12px;
 
+        h2{
+            margin-bottom: 0;
+        }
+    }
+}
+
+@media (max-width: 1100px) {
+    .about__content{
+        flex-direction: column;
+        gap: 20px;
+
+        &__img{
+            width: 100%;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .about{
+        padding: 32px 0;
+    }
+    .about__content{
+        padding: 16px;
+        border-radius: 12px;
+
+        &__img{
+            border-radius: 8px;
+        }
+    }
+    .about__item{
+        grid-template-columns: 110px 1fr;
+    }
 }
